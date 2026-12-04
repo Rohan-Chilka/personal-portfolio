@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rohan Chilka — Frontend Developer &amp; Accessibility Specialist</title>
+  <meta name="description"
+    content="Personal portfolio of Rohan Chilka, a frontend developer specializing in semantic HTML5, WCAG 2.2 web accessibility, responsive CSS, and technical SEO.">
+  <meta name="author" content="Rohan Chilka">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-brand" href="index.html">Rohan Chilka</a>
+      <nav aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="skills.html">Skills</a></li>
+          <li><a class="nav-link" href="projects.html">Projects</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <div class="container">
+      <section class="hero section" aria-labelledby="hero-heading">
+        <div>
+          <span class="hero-eyebrow">Frontend Developer &amp; Accessibility Specialist</span>
+          <h1 id="hero-heading">Hello, I'm Rohan Chilka.</h1>
+          <p class="hero-summary">
+            I design and build fast, inclusive, and standards-compliant websites using semantic HTML5,
+            modern CSS, and WCAG 2.2 accessibility best practices.
+          </p>
+          <div class="button-group">
+            <a class="button button-primary" href="about.html">Learn more about me</a>
+            <a class="button button-secondary" href="contact.html">Get in touch</a>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <img class="profile-image" src="images/profile-placeholder.svg"
+            alt="Placeholder portrait illustration of Rohan Chilka, frontend developer" width="260" height="260">
+        </figure>
+      </section>
+
+      <section class="section" aria-labelledby="focus-heading">
+        <h2 id="focus-heading">Core Focus Areas</h2>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Semantic HTML5</h3>
+            <p>
+              Clean document structure using native landmarks, meaningful headings, and standard
+              controls for maintainability and screen reader clarity.
+            </p>
+          </article>
+          <article class="card">
+            <h3>WCAG 2.2 Accessibility</h3>
+            <p>
+              Inclusive interfaces engineered for keyboard navigation, sufficient color contrast,
+              clear focus indicators, and assistive technologies.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Responsive &amp; SEO Ready</h3>
+            <p>
+              Mobile-first layouts that adapt smoothly across devices, paired with descriptive
+              metadata and fast, lightweight page delivery.
+            </p>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-text">&copy; 2026 Rohan Chilka. Built with semantic HTML5 and accessible CSS.</p>
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="about.html">About</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+
+</html>
