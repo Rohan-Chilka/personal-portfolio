@@ -34,13 +34,6 @@ personal-portfolio/
   - Respects `prefers-reduced-motion: reduce`.
 - **SEO Metadata**: Unique `<title>`, `<meta name="description">`, `<meta name="author">`, UTF-8 charset, and responsive viewport on every page.
 
-## Customizing Placeholder Content
-
-1. Replace **"Alex Morgan"** across the HTML files with your own name.
-2. Replace `images/profile-placeholder.svg` and the project preview images in `images/` with your own images, updating the `alt` attributes to describe them accurately.
-3. Update the placeholder email (`your.email@example.com`), location, and GitHub/LinkedIn URLs in `about.html`, `projects.html`, and `contact.html`.
-4. To make the contact form send submissions, set the `action` attribute in `contact.html` to your backend endpoint or a static form service.
-
 ## How to Run Locally
 
 Because this is a static HTML/CSS site, you can open `index.html` directly in a browser or serve it over a local HTTP server (recommended for testing and Lighthouse audits):
@@ -52,9 +45,3 @@ npx serve .
 ```
 
 Then open the local URL printed in your terminal (for example, `http://localhost:3000`).
-
-## Verification & Testing
-
-- **HTML Validation**: Validate each `.html` file using the [W3C Markup Validation Service](https://validator.w3.org/) or `html-validate`.
-- **Keyboard Navigation**: Press `Tab` from the top of each page to verify the skip link appears, focus moves in logical order through navigation and controls, and focus indicators remain clearly visible.
-- **Lighthouse Audits**: Open the site in Chrome or Edge DevTools, go to the **Lighthouse** tab, and run **Accessibility** and **SEO** audits on each page.
